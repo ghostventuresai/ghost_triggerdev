@@ -85,7 +85,7 @@
   },
   "devDependencies": {
     "@ai-sdk/provider": "3.0.8",
-    "@arethetypeswrong/cli": "^0.15.4",
+    "@arethetypeswrong/cli": "^0.18.3",
     "@types/debug": "^4.1.7",
     "@types/react": "^19.2.14",
     "@types/slug": "^5.0.3",
@@ -93,7 +93,6 @@
     "ai": "^6.0.116",
     "encoding": "^0.1.13",
     "rimraf": "^6.0.1",
-    "tshy": "^3.0.2",
     "tsx": "4.17.0",
     "typed-emitter": "^2.1.0",
     "zod": "3.25.76"
